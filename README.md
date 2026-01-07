@@ -54,6 +54,7 @@ Gitsint is a powerful OSINT platform that helps security researchers, threat int
 ---
 
 ## Star History
+<div align="center">
 
 <a href="https://www.star-history.com/#gitsint-rs/gitsint-rs&type=date&legend=top-left">
  <picture>
@@ -62,11 +63,12 @@ Gitsint is a powerful OSINT platform that helps security researchers, threat int
    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=gitsint-rs/gitsint-rs&type=date&legend=top-left" />
  </picture>
 </a>
+</div>
 
 ---
-<div align="center">
   
 
+<div align="center">
 
 **Trusted by security teams worldwide**
 
